@@ -1,0 +1,66 @@
+{
+  "request": {
+    "question": "How long will my order take and who do I contact if it is late?",
+    "order": {
+      "Road_Distance_km": 19.23,
+      "Vehicle_Type": "Bike",
+      "Traffic_Level": "Low",
+      "Weather": "Clear",
+      "Cuisine_Type": "Cafe",
+      "Pickup_Zone": "CBD",
+      "Day_of_Week": "Monday",
+      "Number_of_Signals": 18,
+      "Order_Items": 1,
+      "Order_Hour": 11,
+      "Is_Festival": 0,
+      "Restaurant_Load": "High",
+      "Delivery_Priority": "Normal",
+      "Dropoff_Zone": "Residential",
+      "Restaurant_Rating": 4.1
+    }
+  },
+  "response": {
+    "planner": "gemini-3.1-flash-lite",
+    "intent": "combined",
+    "tools": [
+      "/predict",
+      "/ask",
+      "save_analysis"
+    ],
+    "prediction": {
+      "predicted_total_minutes": 47.7536,
+      "outside_observed_range": false
+    },
+    "support_query": "Who can I contact if my order is late?",
+    "support": {
+      "answer": "To report a late order, you should open Activity in the Grab app, select the affected order, scroll to Contact Grab, and choose the issue that matches the situation [D03-report-a-late-delivery-or-missing-item]. You must use the specific booking history entry for the late order to provide the support team with context [D03-which-order-should-i-select]. Then, enter the details and submit the report [D03-report-a-late-delivery-or-missing-item].",
+      "insufficient_evidence": false,
+      "citations": [
+        "D03-report-a-late-delivery-or-missing-item",
+        "D03-which-order-should-i-select"
+      ],
+      "retrieved": [
+        {
+          "id": "D03-report-a-late-delivery-or-missing-item",
+          "heading": "Report a late delivery or missing item",
+          "url": "https://www.grab.com/my/support-hotline/",
+          "similarity": 0.584366
+        },
+        {
+          "id": "D03-which-order-should-i-select",
+          "heading": "Which order should I select?",
+          "url": "https://www.grab.com/my/support-hotline/",
+          "similarity": 0.543067
+        },
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "heading": "Cancelling a delayed order",
+          "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+          "similarity": 0.542206
+        }
+      ],
+      "model": "gemini-3.1-flash-lite"
+    },
+    "answer": "Estimated total delivery time from order placement: 47.8 minutes. This is an estimate, not a guaranteed arrival time. To report a late order, you should open Activity in the Grab app, select the affected order, scroll to Contact Grab, and choose the issue that matches the situation [D03-report-a-late-delivery-or-missing-item]. You must use the specific booking history entry for the late order to provide the support team with context [D03-which-order-should-i-select]. Then, enter the details and submit the report [D03-report-a-late-delivery-or-missing-item]."
+  }
+}

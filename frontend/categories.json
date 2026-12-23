@@ -1,0 +1,65 @@
+{
+  "Vehicle_Type": [
+    "Bicycle",
+    "Bike",
+    "Electric Scooter",
+    "Scooter"
+  ],
+  "Traffic_Level": [
+    "High",
+    "Low",
+    "Moderate",
+    "Severe"
+  ],
+  "Weather": [
+    "Clear",
+    "Cloudy",
+    "Fog",
+    "Rain",
+    "Storm"
+  ],
+  "Cuisine_Type": [
+    "Bakery",
+    "Biryani",
+    "Burger",
+    "Cafe",
+    "Chinese",
+    "Desserts",
+    "North Indian",
+    "Pizza",
+    "South Indian"
+  ],
+  "Pickup_Zone": [
+    "CBD",
+    "Commercial",
+    "Industrial",
+    "Residential",
+    "Suburban"
+  ],
+  "Day_of_Week": [
+    "Friday",
+    "Monday",
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday",
+    "Wednesday"
+  ],
+  "Restaurant_Load": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "Delivery_Priority": [
+    "Normal",
+    "Priority",
+    "VIP"
+  ],
+  "Dropoff_Zone": [
+    "CBD",
+    "Commercial",
+    "Industrial",
+    "Residential",
+    "Suburban"
+  ]
+}

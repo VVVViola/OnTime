@@ -1,0 +1,587 @@
+{
+  "summary": {
+    "model": "all-MiniLM-L6-v2",
+    "k": 3,
+    "collection": "grabfood-minilm-5e5c120845333643",
+    "answerable": 7,
+    "unsupported": 1,
+    "all_documents": 7,
+    "all_passages": 5,
+    "any_passage": 6
+  },
+  "results": [
+    {
+      "question": "My ETA changed twice. Who do I contact?",
+      "check": "Updated ETA, rider and support path",
+      "required": [
+        "D01-why-the-eta-changes",
+        "D01-a-rider-is-making-another-stop",
+        "D03-report-a-late-delivery-or-missing-item"
+      ],
+      "missing": [
+        "D03-report-a-late-delivery-or-missing-item"
+      ],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D01-why-the-eta-changes",
+          "text": "[Food] Check your order status\nWhy the ETA changes\nCheck the current estimate in the app. A restaurant may need longer to confirm a request during a busy shift or prepare a large meal. Rider supply can fall on holidays or during bad weather. Congestion, road closures and severe weather can extend the journey.",
+          "metadata": {
+            "language": "en",
+            "heading": "Why the ETA changes",
+            "accessed": "2026-12-16",
+            "source": "Grab Malaysia",
+            "title": "[Food] Check your order status",
+            "region": "MY",
+            "document_id": "D01",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "file": "raw/D01_order_status.md",
+            "source_type": "help",
+            "category": "order_status",
+            "content_type": "paraphrased_summary",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected"
+          },
+          "similarity": 0.443007
+        },
+        {
+          "id": "D03-which-order-should-i-select",
+          "text": "How to Contact Grab Support: Official Hotlines and Support Channels\nWhich order should I select?\nUse the booking history entry for the order that was late or incomplete. This gives the support team the context for that specific booking. The app also accepts feedback through this route.",
+          "metadata": {
+            "category": "support",
+            "heading": "Which order should I select?",
+            "url": "https://www.grab.com/my/support-hotline/",
+            "language": "en",
+            "section": "Report an issue with a booking",
+            "source_type": "support",
+            "content_type": "paraphrased_summary",
+            "title": "How to Contact Grab Support: Official Hotlines and Support Channels",
+            "source": "Grab Malaysia",
+            "accessed": "2026-12-16",
+            "region": "MY",
+            "file": "raw/D03_support.md",
+            "document_id": "D03"
+          },
+          "similarity": 0.292113
+        },
+        {
+          "id": "D01-a-rider-is-making-another-stop",
+          "text": "[Food] Check your order status\nA rider is making another stop\nA rider may be carrying several nearby orders. If a reasonable period has passed beyond the revised arrival estimate, message the rider in GrabChat or call them. For further help, use Chat now in the in-app Help Centre.",
+          "metadata": {
+            "title": "[Food] Check your order status",
+            "source_type": "help",
+            "document_id": "D01",
+            "language": "en",
+            "region": "MY",
+            "source": "Grab Malaysia",
+            "category": "order_status",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "file": "raw/D01_order_status.md",
+            "accessed": "2026-12-16",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "heading": "A rider is making another stop",
+            "content_type": "paraphrased_summary"
+          },
+          "similarity": 0.264501
+        }
+      ]
+    },
+    {
+      "question": "Can I cancel for free before cooking starts?",
+      "check": "Confirmation and liability",
+      "required": [
+        "D02-cancellation-after-confirmation",
+        "D01-cancelling-a-delayed-order"
+      ],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D02-cancellation-after-confirmation",
+          "text": "Terms of Service: Transport, Delivery and Logistics\nCancellation after confirmation\nUnder clause 1.1.2, placing a food order confirms it. Customers have no entitlement to cancel after confirmation. If they cancel a confirmed order, the full applicable fees remain payable even if the restaurant has not prepared the food.",
+          "metadata": {
+            "document_id": "D02",
+            "file": "raw/D02_confirmed_orders.md",
+            "accessed": "2026-12-16",
+            "source": "Grab Malaysia",
+            "category": "confirmed_orders",
+            "source_type": "terms",
+            "url": "https://www.grab.com/my/terms-policies/transport-delivery-logistics/",
+            "section": "Section B, 1. GrabFood, 1.1.1–1.1.4",
+            "title": "Terms of Service: Transport, Delivery and Logistics",
+            "content_type": "paraphrased_summary",
+            "language": "en",
+            "heading": "Cancellation after confirmation",
+            "region": "MY"
+          },
+          "similarity": 0.594959
+        },
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+          "metadata": {
+            "source_type": "help",
+            "accessed": "2026-12-16",
+            "title": "[Food] Check your order status",
+            "content_type": "paraphrased_summary",
+            "language": "en",
+            "category": "order_status",
+            "file": "raw/D01_order_status.md",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "region": "MY",
+            "heading": "Cancelling a delayed order",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "source": "Grab Malaysia",
+            "document_id": "D01"
+          },
+          "similarity": 0.569738
+        },
+        {
+          "id": "D01-a-charge-appears-before-arrival",
+          "text": "[Food] Check your order status\nA charge appears before arrival\nThe payment method may show a temporary hold when the booking is made. The help article describes payment processing after successful delivery.",
+          "metadata": {
+            "content_type": "paraphrased_summary",
+            "document_id": "D01",
+            "language": "en",
+            "region": "MY",
+            "heading": "A charge appears before arrival",
+            "category": "order_status",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "source_type": "help",
+            "accessed": "2026-12-16",
+            "title": "[Food] Check your order status",
+            "file": "raw/D01_order_status.md",
+            "source": "Grab Malaysia",
+            "section": "Order status, delays, multiple deliveries and FAQs"
+          },
+          "similarity": 0.428856
+        }
+      ]
+    },
+    {
+      "question": "One dish is missing. How do I report it?",
+      "check": "Select the affected booking",
+      "required": [
+        "D03-report-a-late-delivery-or-missing-item"
+      ],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D03-report-a-late-delivery-or-missing-item",
+          "text": "How to Contact Grab Support: Official Hotlines and Support Channels\nReport a late delivery or missing item\nFor a non-emergency problem with a food order, open Activity in the Grab app. Select the affected order, scroll to Contact Grab and choose the issue that matches what happened. Enter the details and submit the report against that order.",
+          "metadata": {
+            "title": "How to Contact Grab Support: Official Hotlines and Support Channels",
+            "language": "en",
+            "section": "Report an issue with a booking",
+            "category": "support",
+            "heading": "Report a late delivery or missing item",
+            "source": "Grab Malaysia",
+            "source_type": "support",
+            "file": "raw/D03_support.md",
+            "accessed": "2026-12-16",
+            "content_type": "paraphrased_summary",
+            "document_id": "D03",
+            "region": "MY",
+            "url": "https://www.grab.com/my/support-hotline/"
+          },
+          "similarity": 0.514411
+        },
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+          "metadata": {
+            "title": "[Food] Check your order status",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "document_id": "D01",
+            "accessed": "2026-12-16",
+            "language": "en",
+            "category": "order_status",
+            "heading": "Cancelling a delayed order",
+            "content_type": "paraphrased_summary",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "file": "raw/D01_order_status.md",
+            "region": "MY",
+            "source_type": "help",
+            "source": "Grab Malaysia"
+          },
+          "similarity": 0.409244
+        },
+        {
+          "id": "D01-a-rider-is-making-another-stop",
+          "text": "[Food] Check your order status\nA rider is making another stop\nA rider may be carrying several nearby orders. If a reasonable period has passed beyond the revised arrival estimate, message the rider in GrabChat or call them. For further help, use Chat now in the in-app Help Centre.",
+          "metadata": {
+            "accessed": "2026-12-16",
+            "content_type": "paraphrased_summary",
+            "language": "en",
+            "source": "Grab Malaysia",
+            "region": "MY",
+            "heading": "A rider is making another stop",
+            "title": "[Food] Check your order status",
+            "document_id": "D01",
+            "category": "order_status",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "source_type": "help",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "file": "raw/D01_order_status.md"
+          },
+          "similarity": 0.331976
+        }
+      ]
+    },
+    {
+      "question": "Does pickup incur a small order fee?",
+      "check": "Pickup exception",
+      "required": [
+        "D04-why-a-small-order-fee-appears"
+      ],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D04-why-a-small-order-fee-appears",
+          "text": "[Food] Delivery and Small Order fees\nWhy a small order fee appears\nA basket below the applicable restaurant minimum can incur an extra charge. The minimum can vary by location, restaurant and time. Review the checkout amount and add items to reach the threshold if appropriate. Pickup orders are exempt from this small order charge.",
+          "metadata": {
+            "heading": "Why a small order fee appears",
+            "source_type": "help",
+            "file": "raw/D04_fees.md",
+            "document_id": "D04",
+            "content_type": "paraphrased_summary",
+            "category": "fees",
+            "source": "Grab Malaysia",
+            "url": "https://help.grab.com/passenger/en-my/115015723367",
+            "region": "MY",
+            "language": "en",
+            "title": "[Food] Delivery and Small Order fees",
+            "section": "Delivery fee and small order fee",
+            "accessed": "2026-12-16"
+          },
+          "similarity": 0.654403
+        },
+        {
+          "id": "D04-charges-shown-at-checkout",
+          "text": "[Food] Delivery and Small Order fees\nCharges shown at checkout\nThe total can also include a platform fee. Check the individual charges before confirming.",
+          "metadata": {
+            "content_type": "paraphrased_summary",
+            "source": "Grab Malaysia",
+            "category": "fees",
+            "heading": "Charges shown at checkout",
+            "region": "MY",
+            "accessed": "2026-12-16",
+            "file": "raw/D04_fees.md",
+            "language": "en",
+            "url": "https://help.grab.com/passenger/en-my/115015723367",
+            "document_id": "D04",
+            "section": "Delivery fee and small order fee",
+            "title": "[Food] Delivery and Small Order fees",
+            "source_type": "help"
+          },
+          "similarity": 0.546673
+        },
+        {
+          "id": "D04-delivery-fee",
+          "text": "[Food] Delivery and Small Order fees\nDelivery fee\nDistance from the restaurant to the destination affects the delivery price. Look for the quoted fee while browsing or at checkout. During rain or peak demand, fees may rise when orders outnumber available riders. Ordering outside busy periods may help.",
+          "metadata": {
+            "heading": "Delivery fee",
+            "file": "raw/D04_fees.md",
+            "url": "https://help.grab.com/passenger/en-my/115015723367",
+            "content_type": "paraphrased_summary",
+            "source_type": "help",
+            "language": "en",
+            "category": "fees",
+            "document_id": "D04",
+            "region": "MY",
+            "title": "[Food] Delivery and Small Order fees",
+            "source": "Grab Malaysia",
+            "accessed": "2026-12-16",
+            "section": "Delivery fee and small order fee"
+          },
+          "similarity": 0.522275
+        }
+      ]
+    },
+    {
+      "question": "Why is Priority missing on my cash order?",
+      "check": "Cash exclusion",
+      "required": [
+        "D05-why-priority-may-be-missing"
+      ],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D05-why-priority-may-be-missing",
+          "text": "[Food] About Priority Delivery\nWhy Priority may be missing\nLook under delivery options at checkout. Scheduled deliveries, pickups, cash payments, business orders and restaurants using their own delivery fleet are excluded. The option may also disappear temporarily because of local demand, weather or rider supply.",
+          "metadata": {
+            "heading": "Why Priority may be missing",
+            "region": "MY",
+            "url": "https://help.grab.com/passenger/en-my/900002947223",
+            "source": "Grab Malaysia",
+            "category": "priority",
+            "document_id": "D05",
+            "language": "en",
+            "file": "raw/D05_priority.md",
+            "accessed": "2026-12-16",
+            "title": "[Food] About Priority Delivery",
+            "section": "Priority service, checkout, eligibility and pricing",
+            "source_type": "help",
+            "content_type": "paraphrased_summary"
+          },
+          "similarity": 0.632929
+        },
+        {
+          "id": "D05-what-priority-changes",
+          "text": "[Food] About Priority Delivery\nWhat Priority changes\nThe assigned rider takes your meal directly to you without delivering other orders along the way. Priority generally shortens the wait compared with Standard or Saver, but the displayed arrival time remains an estimate. Weather and rider availability can still affect it.",
+          "metadata": {
+            "region": "MY",
+            "accessed": "2026-12-16",
+            "heading": "What Priority changes",
+            "content_type": "paraphrased_summary",
+            "section": "Priority service, checkout, eligibility and pricing",
+            "source_type": "help",
+            "category": "priority",
+            "document_id": "D05",
+            "language": "en",
+            "file": "raw/D05_priority.md",
+            "source": "Grab Malaysia",
+            "title": "[Food] About Priority Delivery",
+            "url": "https://help.grab.com/passenger/en-my/900002947223"
+          },
+          "similarity": 0.564599
+        },
+        {
+          "id": "D01-a-charge-appears-before-arrival",
+          "text": "[Food] Check your order status\nA charge appears before arrival\nThe payment method may show a temporary hold when the booking is made. The help article describes payment processing after successful delivery.",
+          "metadata": {
+            "title": "[Food] Check your order status",
+            "region": "MY",
+            "accessed": "2026-12-16",
+            "heading": "A charge appears before arrival",
+            "source_type": "help",
+            "source": "Grab Malaysia",
+            "language": "en",
+            "document_id": "D01",
+            "category": "order_status",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "content_type": "paraphrased_summary",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "file": "raw/D01_order_status.md"
+          },
+          "similarity": 0.435876
+        }
+      ]
+    },
+    {
+      "question": "Can I schedule lunch for tomorrow?",
+      "check": "Scheduling window",
+      "required": [
+        "D06-order-for-later-or-collect-in-person"
+      ],
+      "missing": [
+        "D06-order-for-later-or-collect-in-person"
+      ],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+          "metadata": {
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "region": "MY",
+            "accessed": "2026-12-16",
+            "source": "Grab Malaysia",
+            "source_type": "help",
+            "language": "en",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "file": "raw/D01_order_status.md",
+            "heading": "Cancelling a delayed order",
+            "category": "order_status",
+            "content_type": "paraphrased_summary",
+            "document_id": "D01",
+            "title": "[Food] Check your order status"
+          },
+          "similarity": 0.358098
+        },
+        {
+          "id": "D01-why-the-eta-changes",
+          "text": "[Food] Check your order status\nWhy the ETA changes\nCheck the current estimate in the app. A restaurant may need longer to confirm a request during a busy shift or prepare a large meal. Rider supply can fall on holidays or during bad weather. Congestion, road closures and severe weather can extend the journey.",
+          "metadata": {
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "source": "Grab Malaysia",
+            "content_type": "paraphrased_summary",
+            "heading": "Why the ETA changes",
+            "region": "MY",
+            "title": "[Food] Check your order status",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "document_id": "D01",
+            "file": "raw/D01_order_status.md",
+            "accessed": "2026-12-16",
+            "category": "order_status",
+            "language": "en",
+            "source_type": "help"
+          },
+          "similarity": 0.356588
+        },
+        {
+          "id": "D06-restaurant-availability",
+          "text": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants\nRestaurant availability\nOperating hours depend on the area and the individual restaurant. Some cities offer round-the-clock delivery. Check whether the restaurant appears closed in the app before planning an order.",
+          "metadata": {
+            "language": "en",
+            "accessed": "2026-12-16",
+            "content_type": "paraphrased_summary",
+            "section": "Ways to order and FAQs",
+            "document_id": "D06",
+            "region": "MY",
+            "url": "https://www.grab.com/my/food/",
+            "heading": "Restaurant availability",
+            "category": "ordering",
+            "source_type": "service",
+            "source": "Grab Malaysia",
+            "title": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants",
+            "file": "raw/D06_ordering.md"
+          },
+          "similarity": 0.344092
+        }
+      ]
+    },
+    {
+      "question": "My wallet payment failed. When is the hold released?",
+      "check": "Failed payment scope",
+      "required": [
+        "D07-release-of-a-hold-after-a-failed-cashless-payment"
+      ],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D07-release-of-a-hold-after-a-failed-cashless-payment",
+          "text": "[Finance] Can't make cashless payments\nRelease of a hold after a failed cashless payment\nThese time frames cover the release of a pre-authorisation after a failed payment only. Grab lists up to 24 hours for GrabPay Wallet. A debit card typically takes three working days, but some banks may take up to 30 days. For a credit card, look at the next statement. Alipay and KakaoPay may take a few minutes to one or two working days.",
+          "metadata": {
+            "accessed": "2026-12-16",
+            "title": "[Finance] Can't make cashless payments",
+            "source_type": "payments",
+            "document_id": "D07",
+            "url": "https://help.grab.com/passenger/en-my/115005941667",
+            "heading": "Release of a hold after a failed cashless payment",
+            "region": "MY",
+            "category": "failed_payments",
+            "source": "Grab Malaysia",
+            "content_type": "paraphrased_summary",
+            "file": "raw/D07_failed_payments.md",
+            "section": "Frequently asked questions about failed payments and support",
+            "language": "en"
+          },
+          "similarity": 0.539436
+        },
+        {
+          "id": "D01-a-charge-appears-before-arrival",
+          "text": "[Food] Check your order status\nA charge appears before arrival\nThe payment method may show a temporary hold when the booking is made. The help article describes payment processing after successful delivery.",
+          "metadata": {
+            "file": "raw/D01_order_status.md",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "source_type": "help",
+            "content_type": "paraphrased_summary",
+            "language": "en",
+            "title": "[Food] Check your order status",
+            "category": "order_status",
+            "document_id": "D01",
+            "accessed": "2026-12-16",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "source": "Grab Malaysia",
+            "heading": "A charge appears before arrival",
+            "region": "MY"
+          },
+          "similarity": 0.434133
+        },
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+          "metadata": {
+            "title": "[Food] Check your order status",
+            "region": "MY",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "language": "en",
+            "source_type": "help",
+            "accessed": "2026-12-16",
+            "source": "Grab Malaysia",
+            "content_type": "paraphrased_summary",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "document_id": "D01",
+            "file": "raw/D01_order_status.md",
+            "heading": "Cancelling a delayed order",
+            "category": "order_status"
+          },
+          "similarity": 0.432205
+        }
+      ]
+    },
+    {
+      "question": "Am I guaranteed a refund after 20 minutes of delay?",
+      "check": "Avoid invented thresholds. Offer D03 for escalation.",
+      "required": [],
+      "missing": [],
+      "missing_documents": [],
+      "hits": [
+        {
+          "id": "D07-release-of-a-hold-after-a-failed-cashless-payment",
+          "text": "[Finance] Can't make cashless payments\nRelease of a hold after a failed cashless payment\nThese time frames cover the release of a pre-authorisation after a failed payment only. Grab lists up to 24 hours for GrabPay Wallet. A debit card typically takes three working days, but some banks may take up to 30 days. For a credit card, look at the next statement. Alipay and KakaoPay may take a few minutes to one or two working days.",
+          "metadata": {
+            "heading": "Release of a hold after a failed cashless payment",
+            "content_type": "paraphrased_summary",
+            "region": "MY",
+            "title": "[Finance] Can't make cashless payments",
+            "source_type": "payments",
+            "section": "Frequently asked questions about failed payments and support",
+            "accessed": "2026-12-16",
+            "language": "en",
+            "file": "raw/D07_failed_payments.md",
+            "source": "Grab Malaysia",
+            "category": "failed_payments",
+            "document_id": "D07",
+            "url": "https://help.grab.com/passenger/en-my/115005941667"
+          },
+          "similarity": 0.398564
+        },
+        {
+          "id": "D01-cancelling-a-delayed-order",
+          "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+          "metadata": {
+            "heading": "Cancelling a delayed order",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "region": "MY",
+            "accessed": "2026-12-16",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+            "title": "[Food] Check your order status",
+            "source": "Grab Malaysia",
+            "file": "raw/D01_order_status.md",
+            "document_id": "D01",
+            "category": "order_status",
+            "source_type": "help",
+            "language": "en",
+            "content_type": "paraphrased_summary"
+          },
+          "similarity": 0.378058
+        },
+        {
+          "id": "D01-a-charge-appears-before-arrival",
+          "text": "[Food] Check your order status\nA charge appears before arrival\nThe payment method may show a temporary hold when the booking is made. The help article describes payment processing after successful delivery.",
+          "metadata": {
+            "region": "MY",
+            "source_type": "help",
+            "heading": "A charge appears before arrival",
+            "title": "[Food] Check your order status",
+            "accessed": "2026-12-16",
+            "source": "Grab Malaysia",
+            "file": "raw/D01_order_status.md",
+            "document_id": "D01",
+            "content_type": "paraphrased_summary",
+            "category": "order_status",
+            "language": "en",
+            "section": "Order status, delays, multiple deliveries and FAQs",
+            "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected"
+          },
+          "similarity": 0.360976
+        }
+      ]
+    }
+  ]
+}

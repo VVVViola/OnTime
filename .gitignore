@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+*.zip
+.venv*/
+.local-mongo/
+.rag_cache/
+__pycache__/
+*.pyc
+node_modules/
+.npm-cache/
+dist/
+backend/evaluation/

@@ -1,0 +1,49 @@
+{
+    "model_name": "CatBoost",
+    "configuration": "After Tuning",
+    "feature_set": "G",
+    "selected_features": [
+        "Road_Distance_km",
+        "Vehicle_Type",
+        "Traffic_Level",
+        "Weather",
+        "Cuisine_Type",
+        "Pickup_Zone",
+        "Day_of_Week",
+        "Number_of_Signals",
+        "Order_Items",
+        "Order_Hour",
+        "Is_Festival",
+        "Restaurant_Load",
+        "Delivery_Priority",
+        "Dropoff_Zone",
+        "Restaurant_Rating"
+    ],
+    "categorical_features": [
+        "Vehicle_Type",
+        "Traffic_Level",
+        "Weather",
+        "Cuisine_Type",
+        "Pickup_Zone",
+        "Day_of_Week",
+        "Restaurant_Load",
+        "Delivery_Priority",
+        "Dropoff_Zone"
+    ],
+    "numerical_features": [
+        "Road_Distance_km",
+        "Number_of_Signals",
+        "Order_Items",
+        "Order_Hour",
+        "Is_Festival",
+        "Restaurant_Rating"
+    ],
+    "target": "Time_taken_min",
+    "prediction_unit": "minutes",
+    "prediction_point": "After rider assignment",
+    "categorical_missing_value": "Unknown",
+    "random_seed": 42,
+    "cv_mae": 3.1398177593481997,
+    "cv_rmse": 3.995163446883191,
+    "cv_r2": 0.987243290413022
+}

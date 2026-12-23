@@ -1,0 +1,382 @@
+[
+  {
+    "id": "D01-why-the-eta-changes",
+    "text": "[Food] Check your order status\nWhy the ETA changes\nCheck the current estimate in the app. A restaurant may need longer to confirm a request during a busy shift or prepare a large meal. Rider supply can fall on holidays or during bad weather. Congestion, road closures and severe weather can extend the journey.",
+    "metadata": {
+      "document_id": "D01",
+      "title": "[Food] Check your order status",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+      "region": "MY",
+      "language": "en",
+      "category": "order_status",
+      "source_type": "help",
+      "section": "Order status, delays, multiple deliveries and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D01_order_status.md",
+      "heading": "Why the ETA changes"
+    }
+  },
+  {
+    "id": "D01-a-rider-is-making-another-stop",
+    "text": "[Food] Check your order status\nA rider is making another stop\nA rider may be carrying several nearby orders. If a reasonable period has passed beyond the revised arrival estimate, message the rider in GrabChat or call them. For further help, use Chat now in the in-app Help Centre.",
+    "metadata": {
+      "document_id": "D01",
+      "title": "[Food] Check your order status",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+      "region": "MY",
+      "language": "en",
+      "category": "order_status",
+      "source_type": "help",
+      "section": "Order status, delays, multiple deliveries and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D01_order_status.md",
+      "heading": "A rider is making another stop"
+    }
+  },
+  {
+    "id": "D01-cancelling-a-delayed-order",
+    "text": "[Food] Check your order status\nCancelling a delayed order\nThe help article says that cancellation is unavailable once preparation begins. For an already confirmed order, also check the confirmation and payment rules in the GrabFood consumer terms.",
+    "metadata": {
+      "document_id": "D01",
+      "title": "[Food] Check your order status",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+      "region": "MY",
+      "language": "en",
+      "category": "order_status",
+      "source_type": "help",
+      "section": "Order status, delays, multiple deliveries and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D01_order_status.md",
+      "heading": "Cancelling a delayed order"
+    }
+  },
+  {
+    "id": "D01-a-charge-appears-before-arrival",
+    "text": "[Food] Check your order status\nA charge appears before arrival\nThe payment method may show a temporary hold when the booking is made. The help article describes payment processing after successful delivery.",
+    "metadata": {
+      "document_id": "D01",
+      "title": "[Food] Check your order status",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/360001018427-Why-is-my-delivery-taking-longer-than-expected",
+      "region": "MY",
+      "language": "en",
+      "category": "order_status",
+      "source_type": "help",
+      "section": "Order status, delays, multiple deliveries and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D01_order_status.md",
+      "heading": "A charge appears before arrival"
+    }
+  },
+  {
+    "id": "D02-cancellation-after-confirmation",
+    "text": "Terms of Service: Transport, Delivery and Logistics\nCancellation after confirmation\nUnder clause 1.1.2, placing a food order confirms it. Customers have no entitlement to cancel after confirmation. If they cancel a confirmed order, the full applicable fees remain payable even if the restaurant has not prepared the food.",
+    "metadata": {
+      "document_id": "D02",
+      "title": "Terms of Service: Transport, Delivery and Logistics",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/terms-policies/transport-delivery-logistics/",
+      "region": "MY",
+      "language": "en",
+      "category": "confirmed_orders",
+      "source_type": "terms",
+      "section": "Section B, 1. GrabFood, 1.1.1–1.1.4",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D02_confirmed_orders.md",
+      "heading": "Cancellation after confirmation"
+    }
+  },
+  {
+    "id": "D02-missed-self-pickup",
+    "text": "Terms of Service: Transport, Delivery and Logistics\nMissed self-pickup\nClause 1.1.2 treats a missed collection window as a cancellation by the customer. After that window, neither Grab nor the partner has to keep the food available.",
+    "metadata": {
+      "document_id": "D02",
+      "title": "Terms of Service: Transport, Delivery and Logistics",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/terms-policies/transport-delivery-logistics/",
+      "region": "MY",
+      "language": "en",
+      "category": "confirmed_orders",
+      "source_type": "terms",
+      "section": "Section B, 1. GrabFood, 1.1.1–1.1.4",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D02_confirmed_orders.md",
+      "heading": "Missed self-pickup"
+    }
+  },
+  {
+    "id": "D02-why-an-order-may-not-be-processed",
+    "text": "Terms of Service: Transport, Delivery and Logistics\nWhy an order may not be processed\nUnder clauses 1.1.3 and 1.1.4 a partner may call to verify details or discuss changes. An unreachable customer, an address outside the delivery area or unavailable items can prevent processing.",
+    "metadata": {
+      "document_id": "D02",
+      "title": "Terms of Service: Transport, Delivery and Logistics",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/terms-policies/transport-delivery-logistics/",
+      "region": "MY",
+      "language": "en",
+      "category": "confirmed_orders",
+      "source_type": "terms",
+      "section": "Section B, 1. GrabFood, 1.1.1–1.1.4",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D02_confirmed_orders.md",
+      "heading": "Why an order may not be processed"
+    }
+  },
+  {
+    "id": "D03-report-a-late-delivery-or-missing-item",
+    "text": "How to Contact Grab Support: Official Hotlines and Support Channels\nReport a late delivery or missing item\nFor a non-emergency problem with a food order, open Activity in the Grab app. Select the affected order, scroll to Contact Grab and choose the issue that matches what happened. Enter the details and submit the report against that order.",
+    "metadata": {
+      "document_id": "D03",
+      "title": "How to Contact Grab Support: Official Hotlines and Support Channels",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/support-hotline/",
+      "region": "MY",
+      "language": "en",
+      "category": "support",
+      "source_type": "support",
+      "section": "Report an issue with a booking",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D03_support.md",
+      "heading": "Report a late delivery or missing item"
+    }
+  },
+  {
+    "id": "D03-which-order-should-i-select",
+    "text": "How to Contact Grab Support: Official Hotlines and Support Channels\nWhich order should I select?\nUse the booking history entry for the order that was late or incomplete. This gives the support team the context for that specific booking. The app also accepts feedback through this route.",
+    "metadata": {
+      "document_id": "D03",
+      "title": "How to Contact Grab Support: Official Hotlines and Support Channels",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/support-hotline/",
+      "region": "MY",
+      "language": "en",
+      "category": "support",
+      "source_type": "support",
+      "section": "Report an issue with a booking",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D03_support.md",
+      "heading": "Which order should I select?"
+    }
+  },
+  {
+    "id": "D04-delivery-fee",
+    "text": "[Food] Delivery and Small Order fees\nDelivery fee\nDistance from the restaurant to the destination affects the delivery price. Look for the quoted fee while browsing or at checkout. During rain or peak demand, fees may rise when orders outnumber available riders. Ordering outside busy periods may help.",
+    "metadata": {
+      "document_id": "D04",
+      "title": "[Food] Delivery and Small Order fees",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/115015723367",
+      "region": "MY",
+      "language": "en",
+      "category": "fees",
+      "source_type": "help",
+      "section": "Delivery fee and small order fee",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D04_fees.md",
+      "heading": "Delivery fee"
+    }
+  },
+  {
+    "id": "D04-why-a-small-order-fee-appears",
+    "text": "[Food] Delivery and Small Order fees\nWhy a small order fee appears\nA basket below the applicable restaurant minimum can incur an extra charge. The minimum can vary by location, restaurant and time. Review the checkout amount and add items to reach the threshold if appropriate. Pickup orders are exempt from this small order charge.",
+    "metadata": {
+      "document_id": "D04",
+      "title": "[Food] Delivery and Small Order fees",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/115015723367",
+      "region": "MY",
+      "language": "en",
+      "category": "fees",
+      "source_type": "help",
+      "section": "Delivery fee and small order fee",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D04_fees.md",
+      "heading": "Why a small order fee appears"
+    }
+  },
+  {
+    "id": "D04-charges-shown-at-checkout",
+    "text": "[Food] Delivery and Small Order fees\nCharges shown at checkout\nThe total can also include a platform fee. Check the individual charges before confirming.",
+    "metadata": {
+      "document_id": "D04",
+      "title": "[Food] Delivery and Small Order fees",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/115015723367",
+      "region": "MY",
+      "language": "en",
+      "category": "fees",
+      "source_type": "help",
+      "section": "Delivery fee and small order fee",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D04_fees.md",
+      "heading": "Charges shown at checkout"
+    }
+  },
+  {
+    "id": "D05-what-priority-changes",
+    "text": "[Food] About Priority Delivery\nWhat Priority changes\nThe assigned rider takes your meal directly to you without delivering other orders along the way. Priority generally shortens the wait compared with Standard or Saver, but the displayed arrival time remains an estimate. Weather and rider availability can still affect it.",
+    "metadata": {
+      "document_id": "D05",
+      "title": "[Food] About Priority Delivery",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/900002947223",
+      "region": "MY",
+      "language": "en",
+      "category": "priority",
+      "source_type": "help",
+      "section": "Priority service, checkout, eligibility and pricing",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D05_priority.md",
+      "heading": "What Priority changes"
+    }
+  },
+  {
+    "id": "D05-why-priority-may-be-missing",
+    "text": "[Food] About Priority Delivery\nWhy Priority may be missing\nLook under delivery options at checkout. Scheduled deliveries, pickups, cash payments, business orders and restaurants using their own delivery fleet are excluded. The option may also disappear temporarily because of local demand, weather or rider supply.",
+    "metadata": {
+      "document_id": "D05",
+      "title": "[Food] About Priority Delivery",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/900002947223",
+      "region": "MY",
+      "language": "en",
+      "category": "priority",
+      "source_type": "help",
+      "section": "Priority service, checkout, eligibility and pricing",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D05_priority.md",
+      "heading": "Why Priority may be missing"
+    }
+  },
+  {
+    "id": "D05-price",
+    "text": "[Food] About Priority Delivery\nPrice\nPriority pricing can vary with the location, time and number of available riders.",
+    "metadata": {
+      "document_id": "D05",
+      "title": "[Food] About Priority Delivery",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/900002947223",
+      "region": "MY",
+      "language": "en",
+      "category": "priority",
+      "source_type": "help",
+      "section": "Priority service, checkout, eligibility and pricing",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D05_priority.md",
+      "heading": "Price"
+    }
+  },
+  {
+    "id": "D06-order-for-later-or-collect-in-person",
+    "text": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants\nOrder for later or collect in person\nGrabFood Malaysia describes scheduled delivery up to two days ahead. Customers can also choose self-pickup at a participating restaurant to save the delivery charge.",
+    "metadata": {
+      "document_id": "D06",
+      "title": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/food/",
+      "region": "MY",
+      "language": "en",
+      "category": "ordering",
+      "source_type": "service",
+      "section": "Ways to order and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D06_ordering.md",
+      "heading": "Order for later or collect in person"
+    }
+  },
+  {
+    "id": "D06-restaurant-availability",
+    "text": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants\nRestaurant availability\nOperating hours depend on the area and the individual restaurant. Some cities offer round-the-clock delivery. Check whether the restaurant appears closed in the app before planning an order.",
+    "metadata": {
+      "document_id": "D06",
+      "title": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/food/",
+      "region": "MY",
+      "language": "en",
+      "category": "ordering",
+      "source_type": "service",
+      "section": "Ways to order and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D06_ordering.md",
+      "heading": "Restaurant availability"
+    }
+  },
+  {
+    "id": "D06-cash-on-delivery",
+    "text": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants\nCash on delivery\nThe Malaysia FAQ lists a cash limit of RM100 inclusive. Choose Cash under the payment method at checkout where available. Have enough money ready and message the rider in advance if paying with large notes so they can plan for change.",
+    "metadata": {
+      "document_id": "D06",
+      "title": "GrabFood Malaysia | Food Delivery & Takeout from Top Restaurants",
+      "source": "Grab Malaysia",
+      "url": "https://www.grab.com/my/food/",
+      "region": "MY",
+      "language": "en",
+      "category": "ordering",
+      "source_type": "service",
+      "section": "Ways to order and FAQs",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D06_ordering.md",
+      "heading": "Cash on delivery"
+    }
+  },
+  {
+    "id": "D07-release-of-a-hold-after-a-failed-cashless-payment",
+    "text": "[Finance] Can't make cashless payments\nRelease of a hold after a failed cashless payment\nThese time frames cover the release of a pre-authorisation after a failed payment only. Grab lists up to 24 hours for GrabPay Wallet. A debit card typically takes three working days, but some banks may take up to 30 days. For a credit card, look at the next statement. Alipay and KakaoPay may take a few minutes to one or two working days.",
+    "metadata": {
+      "document_id": "D07",
+      "title": "[Finance] Can't make cashless payments",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/115005941667",
+      "region": "MY",
+      "language": "en",
+      "category": "failed_payments",
+      "source_type": "payments",
+      "section": "Frequently asked questions about failed payments and support",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D07_failed_payments.md",
+      "heading": "Release of a hold after a failed cashless payment"
+    }
+  },
+  {
+    "id": "D07-reporting-a-payment-error",
+    "text": "[Finance] Can't make cashless payments\nReporting a payment error\nIf the problem continues, use the payment support form. Include the error message and clarify whether you were settling an outstanding balance. Hide sensitive card information in any screenshot.",
+    "metadata": {
+      "document_id": "D07",
+      "title": "[Finance] Can't make cashless payments",
+      "source": "Grab Malaysia",
+      "url": "https://help.grab.com/passenger/en-my/115005941667",
+      "region": "MY",
+      "language": "en",
+      "category": "failed_payments",
+      "source_type": "payments",
+      "section": "Frequently asked questions about failed payments and support",
+      "accessed": "2026-12-16",
+      "content_type": "paraphrased_summary",
+      "file": "raw/D07_failed_payments.md",
+      "heading": "Reporting a payment error"
+    }
+  }
+]

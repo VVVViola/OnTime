@@ -1,0 +1,14 @@
+*
+!package.json
+!package-lock.json
+!main.jsx
+!index.html
+!style.css
+!categories.json
+!example.json
+!vite.config.js
+!nginx.conf
+!public/
+public/*
+!public/clock.svg
+!public/courier.svg

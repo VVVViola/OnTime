@@ -1,0 +1,29 @@
+services:
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:${ONTIME_WEB_PORT:-5173}:80"
+  mongo:
+    image: mongo:8.0
+    volumes:
+      - delivery_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  backend:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      MONGODB_URI: mongodb://mongo:27017
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${ONTIME_API_PORT:-8000}:8000"
+volumes:
+  delivery_data:
+

@@ -1,0 +1,17 @@
+{
+  "Road_Distance_km": 19.23,
+  "Vehicle_Type": "Bike",
+  "Traffic_Level": "Low",
+  "Weather": "Clear",
+  "Cuisine_Type": "Cafe",
+  "Pickup_Zone": "CBD",
+  "Day_of_Week": "Monday",
+  "Number_of_Signals": 18,
+  "Order_Items": 1,
+  "Order_Hour": 11,
+  "Is_Festival": 0,
+  "Restaurant_Load": "High",
+  "Delivery_Priority": "Normal",
+  "Dropoff_Zone": "Residential",
+  "Restaurant_Rating": 4.1
+}
